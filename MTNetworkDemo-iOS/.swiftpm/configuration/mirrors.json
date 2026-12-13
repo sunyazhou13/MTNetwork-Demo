@@ -1,0 +1,9 @@
+{
+  "object" : [
+    {
+      "mirror" : "https://gitee.com/mirrors/Alamofire.git",
+      "original" : "https://github.com/Alamofire/Alamofire.git"
+    }
+  ],
+  "version" : 1
+}

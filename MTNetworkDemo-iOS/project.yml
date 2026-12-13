@@ -1,0 +1,38 @@
+name: MTNetworkDemo
+options:
+  bundleIdPrefix: com.mtnetwork
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+packages:
+  MTNetwork:
+    path: ../MTNetwork
+
+targets:
+  MTNetworkDemo:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Sources
+        excludes:
+          - Info.plist
+    dependencies:
+      - package: MTNetwork
+    info:
+      path: Sources/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.mtnetwork.demo
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+schemes:
+  MTNetworkDemo:
+    build:
+      targets:
+        MTNetworkDemo: all
+    run:
+      config: Debug
